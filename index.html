@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Can You Beat the Bots?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <h1>CAN YOU BEAT THE BOTS?</h1>
+    <p class="sub">5本勝負・3本先取</p>
+
+    <section class="panel">
+      <h2>BOT LEVEL</h2>
+
+      <div class="levels">
+        <button type="button" class="level" data-level="1">1</button>
+        <button type="button" class="level" data-level="2">2</button>
+        <button type="button" class="level" data-level="3">3</button>
+        <button type="button" class="level" data-level="4">4</button>
+        <button type="button" class="level" data-level="5">5</button>
+        <button type="button" class="level f1" data-level="F1">F1</button>
+      </div>
+
+      <p id="selectedLevelText">レベルを選択してください</p>
+
+      <div class="score">
+        <div>
+          <span>YOU</span>
+          <strong id="playerScore">0</strong>
+        </div>
+        <div class="round">
+          ROUND <strong id="round">0</strong>
+        </div>
+        <div>
+          <span>BOT</span>
+          <strong id="botScore">0</strong>
+        </div>
+      </div>
+
+      <button id="reactionArea" class="reaction-area" type="button" disabled>
+        <div id="f1Lights" class="f1-lights hidden">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <span id="mainText">SELECT A LEVEL</span>
+        <small id="subText">レベルを選んでください</small>
+      </button>
+
+      <div class="times">
+        <span>YOU <b id="playerTime">---</b> ms</span>
+        <span>BOT <b id="botTime">---</b> ms</span>
+      </div>
+
+      <button id="startButton" class="start" type="button" disabled>START MATCH</button>
+    </section>
+
+    <p class="help">通常レベルはREADY後にGO!。F1レベルは5つのスタートライトが点灯し、消灯した瞬間がスタート。</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
